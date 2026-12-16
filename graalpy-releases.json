@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 116209490,
         "digest": "sha256:b8568470a622bc29c2e2dffead099b23b06b805d3bd76ea6aacc446087cc02dd",
-        "download_count": 461,
+        "download_count": 467,
         "created_at": "2026-11-24T09:41:04Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-linux-aarch64.tar.gz"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:af9e7dc33b1357b521a5c17a9dbdbb5c5acf06e2fb62eee94e8b1efdf922eb60",
-        "download_count": 24,
+        "download_count": 25,
         "created_at": "2026-11-24T09:40:57Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-linux-aarch64.tar.gz.sha256"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 117079022,
         "digest": "sha256:c8f10df34606a4c0b19b75ad2e2ff9c75b2215b372bc21b36763b89d3adf5568",
-        "download_count": 1912,
+        "download_count": 2011,
         "created_at": "2026-11-24T09:41:11Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-linux-amd64.tar.gz"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:eed7adba79aa347a6d69ec616ae199cb91ae4e6e492011b4b28a6138a7610436",
-        "download_count": 39,
+        "download_count": 41,
         "created_at": "2026-11-24T09:41:03Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-linux-amd64.tar.gz.sha256"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 115127750,
         "digest": "sha256:7c01562f074c1c3f75c412ce6ec2a27a6feaa5337525983665cdac1d9f081633",
-        "download_count": 376,
+        "download_count": 390,
         "created_at": "2026-11-24T09:40:58Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-macos-aarch64.tar.gz"
@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 118144171,
         "digest": "sha256:a8f61b6939a4db2dd29285cae4e33f753a8a5e8f041a8ceb85a97f27b7938f9f",
-        "download_count": 687,
+        "download_count": 765,
         "created_at": "2026-11-24T09:41:16Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-25.6.5-windows-amd64.zip"
@@ -356,7 +356,7 @@
         "state": "uploaded",
         "size": 121237683,
         "digest": "sha256:82e8f3c8ecfe5d15e47bda0673429418419629afff2d6b49a6a57bd063dbc2d5",
-        "download_count": 29,
+        "download_count": 30,
         "created_at": "2026-11-24T09:41:28Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-linux-aarch64.tar.gz"
@@ -392,7 +392,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:c4d7ef08bae1198187e2006a7f452b560e90e408c871773f28b110d4f4944323",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2026-11-24T09:41:35Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-linux-aarch64.tar.gz.sha256"
@@ -428,7 +428,7 @@
         "state": "uploaded",
         "size": 123189303,
         "digest": "sha256:9c9d68730d4e6de5f5e96acddab6f0625b6534026a128ee72a1d5cfe59621520",
-        "download_count": 167,
+        "download_count": 170,
         "created_at": "2026-11-24T09:41:23Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-linux-amd64.tar.gz"
@@ -464,7 +464,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:3d5fe20cc8d76ce2522f98cffa62f95e7c5e6e744aab35f8122f58e3aceac609",
-        "download_count": 26,
+        "download_count": 28,
         "created_at": "2026-11-24T09:41:46Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-linux-amd64.tar.gz.sha256"
@@ -500,7 +500,7 @@
         "state": "uploaded",
         "size": 120185561,
         "digest": "sha256:655c0bde2c9fbf48b4ab3a6a515d5c930262e29d524b0fa3bd68f0645c49e4e2",
-        "download_count": 25,
+        "download_count": 26,
         "created_at": "2026-11-24T09:41:36Z",
         "updated_at": "2026-11-24T10:40:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-macos-aarch64.tar.gz"
@@ -699,7 +699,7 @@
         "state": "uploaded",
         "size": 143238403,
         "digest": "sha256:66ef988cd50a6a657c33ff8c4955ad3608466c537338648dae8db6ea282faf03",
-        "download_count": 11,
+        "download_count": 12,
         "created_at": "2026-11-24T09:48:18Z",
         "updated_at": "2026-11-24T09:48:24Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.5.1/graalpy-25.0.5.1-linux-aarch64.tar.gz"
@@ -735,7 +735,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:de58aedb30649e18790ed0f985bc56e8c23240252f1c771342814fdb9e682485",
-        "download_count": 13,
+        "download_count": 15,
         "created_at": "2026-11-24T09:48:17Z",
         "updated_at": "2026-11-24T09:48:18Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.5.1/graalpy-25.0.5.1-linux-aarch64.tar.gz.sha256"
@@ -807,7 +807,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:d41f46b80fd23be492b836fafcf9fff617a98df39939d8906a112484e5123f36",
-        "download_count": 16,
+        "download_count": 18,
         "created_at": "2026-11-24T09:48:30Z",
         "updated_at": "2026-11-24T09:48:30Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.5.1/graalpy-25.0.5.1-linux-amd64.tar.gz.sha256"
@@ -1066,7 +1066,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:b074019ecd653335575d9b1869487a4e1f094ddc3c5ba41082f725a5070c2220",
-        "download_count": 22,
+        "download_count": 23,
         "created_at": "2026-11-03T10:27:05Z",
         "updated_at": "2026-11-03T16:47:35Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.5.5/graalpy3.13-25.5.5-linux-aarch64.tar.gz.sha256"
@@ -1102,7 +1102,7 @@
         "state": "uploaded",
         "size": 116526529,
         "digest": "sha256:b4ff1358c47d832f48e334bdabff2d632fcf9670519cee50694ffc38bc01dab6",
-        "download_count": 2606,
+        "download_count": 2612,
         "created_at": "2026-11-03T10:27:07Z",
         "updated_at": "2026-11-03T16:47:35Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.5.5/graalpy3.13-25.5.5-linux-amd64.tar.gz"
@@ -1138,7 +1138,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:ae244ff60418f9cf60d66fe68c5fafb9110264a0b93d1d26b88752dfec3b0912",
-        "download_count": 28,
+        "download_count": 29,
         "created_at": "2026-11-03T10:27:28Z",
         "updated_at": "2026-11-03T16:47:35Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.5.5/graalpy3.13-25.5.5-linux-amd64.tar.gz.sha256"
@@ -1174,7 +1174,7 @@
         "state": "uploaded",
         "size": 114277565,
         "digest": "sha256:3228f2075a02d1a614f5584b53707565c37d7c24dc9bcd8b4812e413db377da6",
-        "download_count": 391,
+        "download_count": 397,
         "created_at": "2026-11-03T10:27:12Z",
         "updated_at": "2026-11-03T16:47:35Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.5.5/graalpy3.13-25.5.5-macos-aarch64.tar.gz"
@@ -1649,7 +1649,7 @@
         "state": "uploaded",
         "size": 105397803,
         "digest": "sha256:1323dc064583efd1d6b696d3a9f9e4b1ff8facd0f7cc2b69fe0a0bf7ef06ea1a",
-        "download_count": 1557,
+        "download_count": 1564,
         "created_at": "2026-09-22T10:19:40Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-linux-aarch64.tar.gz"
@@ -1685,7 +1685,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:92059e6b16c07fa36384c4543b1f9b93432daf64ae00e1ae8a60c80952050852",
-        "download_count": 83,
+        "download_count": 84,
         "created_at": "2026-09-22T10:19:20Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-linux-aarch64.tar.gz.sha256"
@@ -1721,7 +1721,7 @@
         "state": "uploaded",
         "size": 106215494,
         "digest": "sha256:8b72e6e513d06976e5c8e051228d69d541fde76d05d5f907eaef4bb31db83af4",
-        "download_count": 14323,
+        "download_count": 14422,
         "created_at": "2026-09-22T10:19:21Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-linux-amd64.tar.gz"
@@ -1757,7 +1757,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:f7fdb7a2e6b87f54d15b6eaa0493b28b6eff2be5488f601e5e723b242407dedd",
-        "download_count": 185,
+        "download_count": 186,
         "created_at": "2026-09-22T10:19:45Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-linux-amd64.tar.gz.sha256"
@@ -1793,7 +1793,7 @@
         "state": "uploaded",
         "size": 105609396,
         "digest": "sha256:aacd819b5c3b6889b6a6275d8009ec1e8e3fe27cf7b77265710a1c9ea931bedd",
-        "download_count": 5278,
+        "download_count": 5279,
         "created_at": "2026-09-22T10:19:13Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-macos-aarch64.tar.gz"
@@ -1865,7 +1865,7 @@
         "state": "uploaded",
         "size": 106879582,
         "digest": "sha256:0ddc8a5883d5d2b64465e672b5cbfc85376e16a36b50044ab78d70340ee8ef3e",
-        "download_count": 1827,
+        "download_count": 1828,
         "created_at": "2026-09-22T10:19:46Z",
         "updated_at": "2026-09-22T10:53:59Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.4.4/graalpy3.13-25.4.4-windows-amd64.zip"
@@ -2340,7 +2340,7 @@
         "state": "uploaded",
         "size": 109945195,
         "digest": "sha256:23515b4e659d645960517b0ceedb90faa84fcb01f0f4497beca5868a1b1ae3ea",
-        "download_count": 3063,
+        "download_count": 3079,
         "created_at": "2026-08-25T07:05:38Z",
         "updated_at": "2026-08-25T07:05:43Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.3.4/graalpy3.13-25.3.4.1-linux-amd64.tar.gz"
@@ -2412,7 +2412,7 @@
         "state": "uploaded",
         "size": 109507993,
         "digest": "sha256:8ac33b5a5d0ee872751595211508fd826f47051ff6e6614032aed1de071eebab",
-        "download_count": 1792,
+        "download_count": 1810,
         "created_at": "2026-08-25T07:05:43Z",
         "updated_at": "2026-08-25T07:05:47Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.3.4/graalpy3.13-25.3.4.1-macos-aarch64.tar.gz"
@@ -2484,7 +2484,7 @@
         "state": "uploaded",
         "size": 110728020,
         "digest": "sha256:b462ea868644c157ea2fe2e4267a2a16b71b3bccd8bb5d5422126a58282ecfa2",
-        "download_count": 1410,
+        "download_count": 1418,
         "created_at": "2026-08-25T07:05:07Z",
         "updated_at": "2026-08-25T07:05:12Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.3.4/graalpy3.13-25.3.4.1-windows-amd64.zip"
@@ -2887,7 +2887,7 @@
         "state": "uploaded",
         "size": 107632720,
         "digest": "sha256:e57472272b1b659ae6ac972117723b0515a49cc9577688ed5563919793170d67",
-        "download_count": 3229,
+        "download_count": 3245,
         "created_at": "2026-07-28T08:19:15Z",
         "updated_at": "2026-07-28T08:19:19Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.2.4/graalpy3.12-25.2.4-linux-aarch64.tar.gz"
@@ -2959,7 +2959,7 @@
         "state": "uploaded",
         "size": 108428063,
         "digest": "sha256:b3d0766ae6d55daa15f0db1f6c884383d7eec506b186d0ba2f702523a78ff28d",
-        "download_count": 38004,
+        "download_count": 38646,
         "created_at": "2026-07-28T08:19:30Z",
         "updated_at": "2026-07-28T08:19:35Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.2.4/graalpy3.12-25.2.4-linux-amd64.tar.gz"
@@ -3031,7 +3031,7 @@
         "state": "uploaded",
         "size": 108014847,
         "digest": "sha256:79f0e1fefb42bb484122ae9e50cb21ce14541d18e6bd66c498e44b459ce652df",
-        "download_count": 9788,
+        "download_count": 9915,
         "created_at": "2026-07-28T08:19:10Z",
         "updated_at": "2026-07-28T08:19:14Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.2.4/graalpy3.12-25.2.4-macos-aarch64.tar.gz"
@@ -3103,7 +3103,7 @@
         "state": "uploaded",
         "size": 109195465,
         "digest": "sha256:b5f9aaec93b2771ef58ea10113cc26ab8291e2748e6c265a6b9538f771d543d0",
-        "download_count": 23001,
+        "download_count": 23511,
         "created_at": "2026-07-28T08:19:25Z",
         "updated_at": "2026-07-28T08:19:30Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.2.4/graalpy3.12-25.2.4-windows-amd64.zip"
@@ -4125,7 +4125,7 @@
         "state": "uploaded",
         "size": 141198138,
         "digest": "sha256:f889a02425b0b55a0f070d63324f3d08e0975ea0b33aa69041c14418cf6cdeec",
-        "download_count": 5318,
+        "download_count": 5338,
         "created_at": "2026-05-21T17:17:12Z",
         "updated_at": "2026-05-21T17:17:20Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-25.0.3-linux-aarch64.tar.gz"
@@ -4197,7 +4197,7 @@
         "state": "uploaded",
         "size": 146324998,
         "digest": "sha256:c351b503d212519ad5e7e835fd9eb56b557ca9d5b6ef59e32b40435603f90bf8",
-        "download_count": 17020,
+        "download_count": 17063,
         "created_at": "2026-05-21T17:17:35Z",
         "updated_at": "2026-05-21T17:17:43Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-25.0.3-linux-amd64.tar.gz"
@@ -4269,7 +4269,7 @@
         "state": "uploaded",
         "size": 126665654,
         "digest": "sha256:387d9f5b376860842bea4d55aae5820974f3f3b68fc36c77ae863a061a888857",
-        "download_count": 6922,
+        "download_count": 6940,
         "created_at": "2026-05-21T17:17:00Z",
         "updated_at": "2026-05-21T17:17:06Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-25.0.3-macos-aarch64.tar.gz"
@@ -4341,7 +4341,7 @@
         "state": "uploaded",
         "size": 126324464,
         "digest": "sha256:2ae5c42b93e08d9e106a017634a3442b272ccae6d08ace157244de0449e937d4",
-        "download_count": 3872,
+        "download_count": 3875,
         "created_at": "2026-05-21T17:17:43Z",
         "updated_at": "2026-05-21T17:17:50Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-25.0.3-windows-amd64.zip"
@@ -4413,7 +4413,7 @@
         "state": "uploaded",
         "size": 120054639,
         "digest": "sha256:1e077318fe2f525f2c6d423548d781bffd4fd01bbf51eccdaa33771e843a0d4f",
-        "download_count": 33,
+        "download_count": 34,
         "created_at": "2026-05-21T17:17:59Z",
         "updated_at": "2026-05-21T17:18:04Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-community-25.0.3-linux-aarch64.tar.gz"
@@ -4449,7 +4449,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:4c07accd3a3e739fff2acdefec65b984d4cdf5ce97f7da5333e99b980505efe2",
-        "download_count": 19,
+        "download_count": 20,
         "created_at": "2026-05-21T17:17:08Z",
         "updated_at": "2026-05-21T17:17:09Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-community-25.0.3-linux-aarch64.tar.gz.sha256"
@@ -4521,7 +4521,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:ea046b74de86766026e0f836b2e441862f32eee994c03d7dd8602a152cce5982",
-        "download_count": 31,
+        "download_count": 32,
         "created_at": "2026-05-21T17:17:09Z",
         "updated_at": "2026-05-21T17:17:10Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.3/graalpy-community-25.0.3-linux-amd64.tar.gz.sha256"
@@ -4744,7 +4744,7 @@
         "state": "uploaded",
         "size": 142093063,
         "digest": "sha256:805f3526296e04692b27ca001ba97674e53d0f036412d9ffc29aeb8b51517ab6",
-        "download_count": 3590,
+        "download_count": 3591,
         "created_at": "2026-01-20T08:02:54Z",
         "updated_at": "2026-01-20T08:03:05Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-25.0.2-linux-aarch64.tar.gz"
@@ -4816,7 +4816,7 @@
         "state": "uploaded",
         "size": 147317603,
         "digest": "sha256:8967e4bae1c5040d62dbc98976f2099d5c36c00a79944e99b848d455e618ecdf",
-        "download_count": 22489,
+        "download_count": 22493,
         "created_at": "2026-01-20T08:03:06Z",
         "updated_at": "2026-01-20T08:03:19Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-25.0.2-linux-amd64.tar.gz"
@@ -4888,7 +4888,7 @@
         "state": "uploaded",
         "size": 127423001,
         "digest": "sha256:c771688b8636932026180bdd9b5e3d6116316fa868faf7e602a60ba020c7bade",
-        "download_count": 4649,
+        "download_count": 4650,
         "created_at": "2026-01-20T08:03:20Z",
         "updated_at": "2026-01-20T08:03:32Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-25.0.2-macos-aarch64.tar.gz"
@@ -5248,7 +5248,7 @@
         "state": "uploaded",
         "size": 121744804,
         "digest": "sha256:928a76d2563c219a07fda1c4c03c3c9d351f94b94beed47c1c5b246f46825596",
-        "download_count": 78,
+        "download_count": 79,
         "created_at": "2026-01-20T08:01:52Z",
         "updated_at": "2026-01-20T08:02:02Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-community-25.0.2-windows-amd64.zip"
@@ -5392,7 +5392,7 @@
         "state": "uploaded",
         "size": 152740699,
         "digest": "sha256:d108e4a21611aec6a7f757ffce321d3a7d073003bd919ba866a08c912c3fa7ec",
-        "download_count": 433,
+        "download_count": 435,
         "created_at": "2026-01-20T08:02:17Z",
         "updated_at": "2026-01-20T08:02:29Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-community-jvm-25.0.2-linux-amd64.tar.gz"
@@ -5680,7 +5680,7 @@
         "state": "uploaded",
         "size": 160126076,
         "digest": "sha256:c7cba060057af113cbf74b80e97f8ee6f072739aa109d8c2be7489552cb3c911",
-        "download_count": 321,
+        "download_count": 322,
         "created_at": "2026-01-20T08:03:57Z",
         "updated_at": "2026-01-20T08:04:11Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-jvm-25.0.2-linux-amd64.tar.gz"
@@ -5824,7 +5824,7 @@
         "state": "uploaded",
         "size": 157740304,
         "digest": "sha256:2f20f64a31390eb30b7e0c5215b566df2aab2b8496a5800b7a8aefdd98400361",
-        "download_count": 66,
+        "download_count": 67,
         "created_at": "2026-01-20T08:04:28Z",
         "updated_at": "2026-01-20T08:04:42Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.2/graalpy-jvm-25.0.2-windows-amd64.zip"
@@ -5939,7 +5939,7 @@
         "state": "uploaded",
         "size": 142340686,
         "digest": "sha256:f3315d1a3f13e7fcd785d0ca9b954d251da5f5d0dedae094c28a0566a239e4fd",
-        "download_count": 2332,
+        "download_count": 2333,
         "created_at": "2025-10-21T08:09:57Z",
         "updated_at": "2025-10-21T08:10:09Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.1/graalpy-25.0.1-linux-aarch64.tar.gz"
@@ -6155,7 +6155,7 @@
         "state": "uploaded",
         "size": 128638441,
         "digest": "sha256:10b0721d52397f0cc85f038900318da2203711cbcfae7899e3faed49d3dc6221",
-        "download_count": 6171,
+        "download_count": 6197,
         "created_at": "2025-10-21T08:10:32Z",
         "updated_at": "2025-10-21T08:10:44Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.1/graalpy-25.0.1-macos-amd64.tar.gz"
@@ -6731,7 +6731,7 @@
         "state": "uploaded",
         "size": 152698887,
         "digest": "sha256:7540141e0d318eca3cc9116f4aa437198ba8e50b16e464fddbb2e7188cc87bcc",
-        "download_count": 237,
+        "download_count": 243,
         "created_at": "2025-10-21T08:09:01Z",
         "updated_at": "2025-10-21T08:09:14Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.1/graalpy-community-jvm-25.0.1-linux-amd64.tar.gz"
@@ -7854,7 +7854,7 @@
         "state": "uploaded",
         "size": 123972290,
         "digest": "sha256:628d5e2af40b2a3ca694bbea169388394dd30fe0727a3f1b4c92319d7bb788d5",
-        "download_count": 450,
+        "download_count": 463,
         "created_at": "2025-09-16T08:53:04Z",
         "updated_at": "2025-09-16T08:53:14Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.0/graalpy-community-25.0.0-linux-amd64.tar.gz"
@@ -8538,7 +8538,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:b745eef8c1446697c8e5b30fc54a5bcb4690cc3355934f76d7f52640ff4e3f39",
-        "download_count": 22,
+        "download_count": 24,
         "created_at": "2025-09-16T08:57:04Z",
         "updated_at": "2025-09-16T08:57:04Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.0/graalpy-jvm-25.0.0-linux-aarch64.tar.gz.sha256"
@@ -8826,7 +8826,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:329765e32559a2432bc1da4d333b928ebbde9962e5647079db1f22eaea642ecc",
-        "download_count": 28,
+        "download_count": 32,
         "created_at": "2025-09-16T08:57:07Z",
         "updated_at": "2025-09-16T08:57:07Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-25.0.0/graalpy-jvm-25.0.0-windows-amd64.zip.sha256"
@@ -8917,7 +8917,7 @@
         "state": "uploaded",
         "size": 306272201,
         "digest": "sha256:c9be459ab9479892b88dd63f8f88cbc7b1067f4cb27ff17f4761b36de6bd73af",
-        "download_count": 17759,
+        "download_count": 17785,
         "created_at": "2025-07-13T13:58:57Z",
         "updated_at": "2025-07-13T13:59:16Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.2/graalpy-24.2.2-linux-aarch64.tar.gz"
@@ -8989,7 +8989,7 @@
         "state": "uploaded",
         "size": 310494600,
         "digest": "sha256:604b7abf6c58038a30866e52da43818af63bcd97909af8b1a96523c7f0e01414",
-        "download_count": 35482,
+        "download_count": 35511,
         "created_at": "2025-07-13T13:59:16Z",
         "updated_at": "2025-07-13T13:59:37Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.2/graalpy-24.2.2-linux-amd64.tar.gz"
@@ -9061,7 +9061,7 @@
         "state": "uploaded",
         "size": 298935210,
         "digest": "sha256:f4a2ae01bae0fa53ec0d19f86d73c6dcc2a162d245552030183b84bfdd8f7635",
-        "download_count": 7873,
+        "download_count": 7891,
         "created_at": "2025-07-13T13:59:37Z",
         "updated_at": "2025-07-13T13:59:55Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.2/graalpy-24.2.2-macos-aarch64.tar.gz"
@@ -9133,7 +9133,7 @@
         "state": "uploaded",
         "size": 299421943,
         "digest": "sha256:2f4d5e7dbdf90e38778dfcb8ca3e1ec7eee257ef726b1937d5bc91b54cdddf9b",
-        "download_count": 4664,
+        "download_count": 4681,
         "created_at": "2025-07-13T13:59:56Z",
         "updated_at": "2025-07-13T14:00:17Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.2/graalpy-24.2.2-macos-amd64.tar.gz"
@@ -9673,7 +9673,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": "sha256:950f0e83057be751374dde64157a9aa1913e5265f1d9f92ba4c4974e1497109f",
-        "download_count": 22,
+        "download_count": 23,
         "created_at": "2025-07-13T14:03:18Z",
         "updated_at": "2025-07-13T14:03:18Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.2/graalpy-community-jvm-24.2.2-linux-aarch64.tar.gz.sha256"
@@ -12315,7 +12315,7 @@
         "state": "uploaded",
         "size": 293297472,
         "digest": null,
-        "download_count": 1709,
+        "download_count": 1711,
         "created_at": "2025-03-10T02:43:06Z",
         "updated_at": "2025-03-10T02:43:25Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.2.0/graalpy-community-24.2.0-linux-amd64.tar.gz"
@@ -13366,7 +13366,7 @@
         "state": "uploaded",
         "size": 376388490,
         "digest": null,
-        "download_count": 27580,
+        "download_count": 27594,
         "created_at": "2025-01-19T20:44:01Z",
         "updated_at": "2025-01-19T20:44:24Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.1.2/graalpy-24.1.2-linux-aarch64.tar.gz"
@@ -13438,7 +13438,7 @@
         "state": "uploaded",
         "size": 380325363,
         "digest": null,
-        "download_count": 62844,
+        "download_count": 62938,
         "created_at": "2025-01-19T20:44:25Z",
         "updated_at": "2025-01-19T20:44:49Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.1.2/graalpy-24.1.2-linux-amd64.tar.gz"
@@ -13510,7 +13510,7 @@
         "state": "uploaded",
         "size": 359392167,
         "digest": null,
-        "download_count": 18338,
+        "download_count": 18350,
         "created_at": "2025-01-19T20:44:49Z",
         "updated_at": "2025-01-19T20:45:12Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.1.2/graalpy-24.1.2-macos-aarch64.tar.gz"
@@ -13582,7 +13582,7 @@
         "state": "uploaded",
         "size": 359737233,
         "digest": null,
-        "download_count": 15110,
+        "download_count": 15121,
         "created_at": "2025-01-19T20:45:12Z",
         "updated_at": "2025-01-19T20:45:34Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.1.2/graalpy-24.1.2-macos-amd64.tar.gz"
@@ -14518,7 +14518,7 @@
         "state": "uploaded",
         "size": 426654125,
         "digest": null,
-        "download_count": 406,
+        "download_count": 407,
         "created_at": "2025-01-19T20:46:41Z",
         "updated_at": "2025-01-19T20:47:07Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.1.2/graalpy-jvm-24.1.2-linux-amd64.tar.gz"
@@ -17875,7 +17875,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2274,
+        "download_count": 2280,
         "created_at": "2024-07-16T12:20:14Z",
         "updated_at": "2024-07-16T12:20:14Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-linux-aarch64.tar.gz.sha256"
@@ -17911,7 +17911,7 @@
         "state": "uploaded",
         "size": 353095453,
         "digest": null,
-        "download_count": 10217,
+        "download_count": 10219,
         "created_at": "2024-07-16T12:16:13Z",
         "updated_at": "2024-07-16T12:16:36Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-linux-amd64.tar.gz"
@@ -17947,7 +17947,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2276,
+        "download_count": 2282,
         "created_at": "2024-07-16T12:20:15Z",
         "updated_at": "2024-07-16T12:20:15Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-linux-amd64.tar.gz.sha256"
@@ -18019,7 +18019,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2275,
+        "download_count": 2281,
         "created_at": "2024-07-16T12:20:15Z",
         "updated_at": "2024-07-16T12:20:15Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-macos-aarch64.tar.gz.sha256"
@@ -18091,7 +18091,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2268,
+        "download_count": 2274,
         "created_at": "2024-07-16T12:20:16Z",
         "updated_at": "2024-07-16T12:20:16Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-macos-amd64.tar.gz.sha256"
@@ -18163,7 +18163,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2267,
+        "download_count": 2273,
         "created_at": "2024-07-16T12:20:16Z",
         "updated_at": "2024-07-16T12:20:16Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-24.0.2/graalpy-24.0.2-windows-amd64.zip.sha256"
@@ -22312,7 +22312,7 @@
         "state": "uploaded",
         "size": 361017728,
         "digest": null,
-        "download_count": 7283,
+        "download_count": 7304,
         "created_at": "2024-01-15T21:05:17Z",
         "updated_at": "2024-01-15T21:05:44Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-23.1.2/graalpy-23.1.2-linux-aarch64.tar.gz"
@@ -22384,7 +22384,7 @@
         "state": "uploaded",
         "size": 365113595,
         "digest": null,
-        "download_count": 13433,
+        "download_count": 13457,
         "created_at": "2024-01-15T21:05:45Z",
         "updated_at": "2024-01-15T21:06:11Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-23.1.2/graalpy-23.1.2-linux-amd64.tar.gz"
@@ -22456,7 +22456,7 @@
         "state": "uploaded",
         "size": 343185864,
         "digest": null,
-        "download_count": 5624,
+        "download_count": 5637,
         "created_at": "2024-01-15T21:06:12Z",
         "updated_at": "2024-01-15T21:06:34Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-23.1.2/graalpy-23.1.2-macos-aarch64.tar.gz"
@@ -22528,7 +22528,7 @@
         "state": "uploaded",
         "size": 344826448,
         "digest": null,
-        "download_count": 5032,
+        "download_count": 5042,
         "created_at": "2024-01-15T21:06:35Z",
         "updated_at": "2024-01-15T21:07:03Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-23.1.2/graalpy-23.1.2-macos-amd64.tar.gz"
@@ -22672,7 +22672,7 @@
         "state": "uploaded",
         "size": 265480971,
         "digest": null,
-        "download_count": 55,
+        "download_count": 56,
         "created_at": "2024-01-15T21:00:23Z",
         "updated_at": "2024-01-15T21:00:48Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/graal-23.1.2/graalpy-community-23.1.2-linux-aarch64.tar.gz"
@@ -28503,7 +28503,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2289,
+        "download_count": 2295,
         "created_at": "2023-01-23T17:18:06Z",
         "updated_at": "2023-01-24T14:32:54Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.1/graalpy-22.3.1-linux-aarch64.tar.gz.sha256"
@@ -28575,7 +28575,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2280,
+        "download_count": 2286,
         "created_at": "2023-01-23T17:18:06Z",
         "updated_at": "2023-01-24T14:32:54Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.1/graalpy-22.3.1-linux-amd64.tar.gz.sha256"
@@ -28647,7 +28647,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2282,
+        "download_count": 2288,
         "created_at": "2023-01-23T17:18:07Z",
         "updated_at": "2023-01-24T14:32:54Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.1/graalpy-22.3.1-macos-aarch64.tar.gz.sha256"
@@ -28719,7 +28719,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 2285,
+        "download_count": 2291,
         "created_at": "2023-01-23T17:18:08Z",
         "updated_at": "2023-01-24T14:32:54Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.1/graalpy-22.3.1-macos-amd64.tar.gz.sha256"
@@ -29259,7 +29259,7 @@
         "state": "uploaded",
         "size": 152823583,
         "digest": null,
-        "download_count": 20447,
+        "download_count": 20454,
         "created_at": "2023-01-23T17:15:40Z",
         "updated_at": "2023-01-23T17:16:10Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.1/python-installable-svm-java17-linux-amd64-22.3.1.jar"
@@ -30790,7 +30790,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 35,
+        "download_count": 38,
         "created_at": "2022-10-21T17:03:00Z",
         "updated_at": "2022-10-21T17:03:00Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.3.0/python-installable-svm-java19-linux-amd64-22.3.0.jar.sha256"
@@ -31049,7 +31049,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 36,
+        "download_count": 38,
         "created_at": "2022-07-24T21:32:53Z",
         "updated_at": "2022-07-24T21:32:53Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.2.0/python-installable-svm-java11-darwin-amd64-22.2.0.jar.sha256"
@@ -31193,7 +31193,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 37,
+        "download_count": 38,
         "created_at": "2022-07-24T21:32:54Z",
         "updated_at": "2022-07-24T21:32:54Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.2.0/python-installable-svm-java17-darwin-amd64-22.2.0.jar.sha256"
@@ -31380,7 +31380,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 38,
+        "download_count": 39,
         "created_at": "2022-04-24T22:07:57Z",
         "updated_at": "2022-04-24T22:07:58Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-22.1.0/graalpython-22.1.0-linux-amd64.tar.gz.sha256"
@@ -32546,7 +32546,7 @@
         "state": "uploaded",
         "size": 64,
         "digest": null,
-        "download_count": 43,
+        "download_count": 44,
         "created_at": "2021-10-19T08:39:33Z",
         "updated_at": "2021-10-19T08:39:34Z",
         "browser_download_url": "https://github.com/oracle/graalpython/releases/download/vm-21.3.0/python-installable-svm-java11-linux-amd64-21.3.0.jar.sha256"
